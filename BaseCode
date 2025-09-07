@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriUdaan - Empowering Indian Farmers with Drone Technology</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header>
+        <div class="hero">
+            <h1>Empowering Indian Farmers with Drone Technology</h1>
+            <p>Revolutionizing agriculture through innovation and precision.</p>
+            <a href="#services" class="cta-button">Explore Our Services</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="service-cards">
+            <div class="card">
+                <h3>Agriculture</h3>
+                <p>Enhancing crop health and yield with aerial solutions.</p>
+            </div>
+            <div class="card">
+                <h3>Enterprise</h3>
+                <p>Providing precision inspection and data collection services.</p>
+            </div>
+            <div class="card">
+                <h3>Defence</h3>
+                <p>Delivering advanced surveillance and reconnaissance drones.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Drone Products Showcase -->
+    <section id="drones">
+        <h2>Our Drones</h2>
+        <div class="drone-gallery">
+            <div class="drone">
+                <img src="drone1.jpg" alt="Drone Model 1">
+                <p>Model 1 - High Efficiency</p>
+            </div>
+            <div class="drone">
+                <img src="drone2.jpg" alt="Drone Model 2">
+                <p>Model 2 - Long Range</p>
+            </div>
+            <div class="drone">
+                <img src="drone3.jpg" alt="Drone Model 3">
+                <p>Model 3 - Heavy Lift</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Metrics -->
+    <section id="impact">
+        <h2>Our Impact</h2>
+        <div class="metrics">
+            <div class="metric">
+                <h3>500+</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="metric">
+                <h3>1,000+</h3>
+                <p>Kilometers Traveled</p>
+            </div>
+            <div class="metric">
+                <h3>200+</h3>
+                <p>Jobs Created</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonials">
+            <blockquote>
+                <p>"AgriUdaan's drones transformed our farming practices, leading to higher yields."</p>
+                <footer>- Neha Singh</footer>
+            </blockquote>
+            <blockquote>
+                <p>"The training provided was top-notch, and the drones are incredibly efficient."</p>
+                <footer>- Vijay Rao</footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="cta">
+        <h2>Join the Drone Revolution</h2>
+        <p>Become a smart farmer or certified drone pilot today.</p>
+        <a href="#contact" class="cta-button">Get Started</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 AgriUdaan | All Rights Reserved</p>
+        <p>Contact us: <a href="mailto:business@agriudaan.com">business@agriudaan.com</a></p>
+    </footer>
+
+</body>
+</html>
